@@ -1,0 +1,30 @@
+body {
+color: rgb(166, 255, 0); 
+background-color: azure;
+
+}
+
+.texto{
+    color: black;
+
+}
+
+.lista{
+    text-align: center;
+
+    color: black;
+}
+
+.texto1{
+color: black;
+
+}
+
+p {
+text-align: center;
+
+}
+ .center{
+text-align: center;
+
+ }
